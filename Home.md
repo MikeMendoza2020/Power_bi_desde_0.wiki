@@ -1,12 +1,2 @@
-Hola mi nombre era Dolly
-
-llegué a casa de mis humanos cuando a penas tenia 4 añitos de nacida, fuí una perrita muy linda, llega de energía y por veces era muy dormilona.
-Y aun cuando dormía brindaba una excelente compañía.
-mis pasatiempos favoritos era ladrarle a todo aquel que pasara por la calle (MI CALLE!!.. jijiji).
-
-Me llamaban también [Borreguita] por ser linda y blanquita.
-
-Ahora estoy en el cielo y desde acá les recuerdo y guardo en mi corazón como yo estoy en el de Ustedes.
-
-les quiero mucho Att. Su Borreguita
+Niña nació el 6 de agosto de 2021 era una perrita llena de energía y sobretodo cariñosa, se robaba el corazón de las personas en un instante. Amaba comer paletas y si no le daban paleta se ponía llorar era toda la dramática y y también le encantaba dormir junto a sus dueños o incluso acompañarlos a ver en el sofá la novela o solamente haciéndole compañía descansando. Era una Perrita superlinda una Chihuahua que en pocos meses robó el corazón de todos lastimosamente Dios decidió llevársela para que le brindará en el cielo alegría a todos allá a la perrita nunca le faltó el amor y atención de sus sueños y se fue muy feliz. Por siempre te vamos a recordar niña en nuestros corazones y mente❤️
 
